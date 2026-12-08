@@ -1,0 +1,18 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 9
+
+TITLE:
+GitHub repository and local-remote synchronization
+
+AIM:
+9. To create and manage a GitHub repository and synchronize local and remote repositories using
+basic Git commands.
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

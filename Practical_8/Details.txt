@@ -1,0 +1,18 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 8
+
+TITLE:
+Linux command-line file management and help
+
+AIM:
+To learn and execute basic Linux command-line operations for file management, directory
+navigation, file viewing, and obtaining command help through the terminal.
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

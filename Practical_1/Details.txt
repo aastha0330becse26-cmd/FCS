@@ -1,0 +1,19 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 1
+
+TITLE:
+Linux installation, GCC compiler, timestamping and Makefile
+
+AIM:
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+c) Time stamping, Automating the execution using makefile
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

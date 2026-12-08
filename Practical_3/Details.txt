@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 3
+
+TITLE:
+Directory-oriented Linux commands
+
+AIM:
+. Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

@@ -1,0 +1,23 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 11
+
+TITLE:
+Create and configure a cloud-based virtual machine
+
+AIM:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual
+machine.
+A Virtual Machine (VM) is a software-based computer that runs on a physical computer or cloud
+infrastructure.
+A cloud-based virtual machine is a VM hosted on a cloud platform. Users can access and manage it
+through the Internet.
+In this experiment, an Ubuntu Linux VM is created using Google Cloud Compute Engine.
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

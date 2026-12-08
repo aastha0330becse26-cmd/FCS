@@ -1,0 +1,18 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 5
+
+TITLE:
+Process management using fork, exec and wait
+
+AIM:
+. Write programs to create and manage processes using system calls such as fork(), exec(), and
+wait(). Study parent–child relationships and process lifecycle behaviour in Linux.
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

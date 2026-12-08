@@ -1,0 +1,18 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 12
+
+TITLE:
+Virtualization using a virtual machine
+
+AIM:
+To understand the concept of virtualization by creating and using a virtual machine in a
+virtualization environment.
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

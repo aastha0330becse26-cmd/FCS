@@ -1,0 +1,18 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 4
+
+TITLE:
+Linux user and system status commands
+
+AIM:
+. Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami,
+id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

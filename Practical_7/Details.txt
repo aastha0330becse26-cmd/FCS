@@ -1,0 +1,18 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 7
+
+TITLE:
+Git version control: repository, staging, commits and history
+
+AIM:
+To understand the basic concepts of version control and perform fundamental Git operations
+such as repository creation, staging, committing, and viewing commit history.
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.

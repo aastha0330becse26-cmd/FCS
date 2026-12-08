@@ -1,0 +1,19 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 6
+
+TITLE:
+Linux memory management: free, vmstat, malloc and sbrk
+
+AIM:
+6. Implement Linux memory management commands: Overview, free, vmstat, Memory
+Allocation System Calls (malloc, sbrk). Analyse how memory is allocated and utilized by
+running processes.
+
+STUDENT DETAILS:
+Name: Aastha
+Roll Number: 2610990330
+Group: G9
+Semester: I
+
+SOURCE:
+Extracted from the uploaded FCS practical file. Refer to the combined PDF in the root folder for original formatting, screenshots, procedures and outputs.
